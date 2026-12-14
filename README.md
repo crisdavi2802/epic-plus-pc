@@ -1,4 +1,6 @@
-# EPIC+ TV (PlayLatam iPhone) - empaquetado
+# EPIC+ TV (PlayLatam) para PC Linux (simulando iPhone)
+
+> **Solo para Linux.** Esta app abre PlayLatam en una ventana WebKitGTK simulando un **celular iPhone** (User-Agent iPhone + modo app instalada/standalone), para que la web funcione en PC.
 
 Lanzador WebKitGTK para abrir `https://playlatam.site/iphone/` en Linux simulando:
 - User-Agent iPhone
