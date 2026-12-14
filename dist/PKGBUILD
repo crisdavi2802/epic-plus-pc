@@ -1,0 +1,19 @@
+pkgname=playlatam-iphone
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="EPIC+ TV (PlayLatam) en PC modo iPhone/standalone (WebKitGTK)"
+arch=('any')
+url="https://playlatam.site/iphone/"
+license=('MIT')
+depends=('python' 'python-gobject' 'gtk3' 'webkit2gtk-4.1' 'epiphany')
+optdepends=('gst-plugins-good: codecs de video'
+            'gst-plugins-bad: codecs de video'
+            'gst-libav: codecs de video')
+source=('playlatam-iphone' 'playlatam-iphone.desktop' 'playlatam-iphone.png')
+sha256sums=('SKIP' 'SKIP' 'SKIP')
+
+package() {
+  install -Dm755 "$srcdir/playlatam-iphone" "$pkgdir/usr/bin/playlatam-iphone"
+  install -Dm644 "$srcdir/playlatam-iphone.desktop" "$pkgdir/usr/share/applications/playlatam-iphone.desktop"
+  install -Dm644 "$srcdir/playlatam-iphone.png" "$pkgdir/usr/share/icons/hicolor/180x180/apps/playlatam-iphone.png"
+}

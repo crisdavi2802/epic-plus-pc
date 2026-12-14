@@ -1,0 +1,30 @@
+app-id: site.playlatam.iPhone
+runtime: org.gnome.Platform
+runtime-version: '48'
+sdk: org.gnome.Sdk
+command: playlatam-iphone
+finish-args:
+  - --share=network
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri
+  - --socket=pulseaudio
+  - --talk-name=org.freedesktop.portal.*
+modules:
+  - name: playlatam-iphone
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 playlatam-iphone /app/bin/playlatam-iphone
+      - install -Dm644 playlatam-iphone.desktop /app/share/applications/site.playlatam.iPhone.desktop
+      - install -Dm644 playlatam-iphone.png /app/share/icons/hicolor/180x180/apps/site.playlatam.iPhone.png
+      - install -Dm644 site.playlatam.iPhone.metainfo.xml /app/share/metainfo/site.playlatam.iPhone.metainfo.xml
+    sources:
+      - type: file
+        path: ../src/playlatam-iphone
+      - type: file
+        path: playlatam-iphone.desktop
+      - type: file
+        path: ../src/playlatam-iphone.png
+      - type: file
+        path: site.playlatam.iPhone.metainfo.xml

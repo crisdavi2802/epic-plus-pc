@@ -1,0 +1,58 @@
+# EPIC+ TV (PlayLatam iPhone) - empaquetado
+
+Lanzador WebKitGTK para abrir `https://playlatam.site/iphone/` en Linux simulando:
+- User-Agent iPhone
+- modo app instalada / standalone (`navigator.standalone=true` + `display-mode: standalone`)
+
+Esto permite pasar la validación de la web (la pantalla "Guárdala como app").
+
+## Contenido
+- `src/` código fuente (script + icono + .desktop)
+- `deb/` archivos de empaquetado Debian
+- `rpm/` spec RPM
+- `arch/PKGBUILD` receta Arch Linux
+- `flatpak/` manifiesto Flatpak/Flathub (`site.playlatam.iPhone.yml`)
+- `dist/` artefactos compilados/generados
+- `build-all.sh` script de compilación
+
+## Instalar DEB (Ubuntu/Debian)
+```bash
+sudo apt install ./dist/playlatam-iphone_1.0.0_all.deb
+```
+
+## Instalar RPM (Fedora)
+```bash
+sudo dnf install ./dist/playlatam-iphone-1.0.0-1.noarch.rpm
+```
+
+## Arch Linux (compilar paquete)
+```bash
+cd arch
+cp ../src/* .
+makepkg -f
+sudo pacman -U playlatam-iphone-*.pkg.tar.zst
+```
+
+## Flatpak (compilar)
+Requiere `flatpak-builder` y runtime GNOME:
+```bash
+cd flatpak
+flatpak install flathub org.gnome.Platform//48 org.gnome.Sdk//48
+flatpak-builder --user --install-deps-from=flathub --force-clean build-dir site.playlatam.iPhone.yml
+flatpak-builder --run build-dir site.playlatam.iPhone.yml playlatam-iphone
+```
+
+Para bundle:
+```bash
+flatpak-builder --repo=repo --force-clean build-dir site.playlatam.iPhone.yml
+flatpak build-bundle repo ../dist/playlatam-iphone.flatpak site.playlatam.iPhone
+```
+
+## Uso
+- Menú: **EPIC+ TV (iPhone)**
+- Terminal: `playlatam-iphone`
+- `Esc` = volver atrás
+- Aceleración por hardware (por defecto `always`):
+  - `EPICPLUS_HWACCEL=never playlatam-iphone`
+  - `EPICPLUS_HWACCEL=ondemand playlatam-iphone`
+  - `EPICPLUS_HWACCEL=always playlatam-iphone`

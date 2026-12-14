@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>site.playlatam.iPhone</id>
+  <name>EPIC+ TV (iPhone)</name>
+  <summary>PlayLatam en PC simulando iPhone/standalone</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Lanzador WebKitGTK para abrir PlayLatam (EPIC+ TV) en Linux.
+    Simula User-Agent iPhone y modo app instalada (standalone) para pasar la validacion de la web.</p>
+  </description>
+  <launchable type="desktop-id">site.playlatam.iPhone.desktop</launchable>
+  <url type="homepage">https://playlatam.site/iphone/</url>
+  <provides>
+    <binary>playlatam-iphone</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>

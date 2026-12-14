@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=EPIC+ TV (iPhone)
+Comment=PlayLatam en modo iPhone/standalone (WebKit)
+Exec=playlatam-iphone
+Terminal=false
+Type=Application
+Icon=site.playlatam.iPhone
+StartupWMClass=playlatam-iphone
+Categories=AudioVideo;Video;Network;
+StartupNotify=true
