@@ -61,3 +61,14 @@ flatpak-builder --run build-dir site.playlatam.iPhone.yml playlatam-iphone
   - `EPICPLUS_HWACCEL=never playlatam-iphone`
   - `EPICPLUS_HWACCEL=ondemand playlatam-iphone`
   - `EPICPLUS_HWACCEL=always playlatam-iphone`
+
+## Windows (no oficial)
+Hay una versión Windows basada en WebView2 en `windows/` (mismo enfoque: simula iPhone + modo app instalada).
+
+Compilar en Windows:
+```powershell
+cd windows/src
+dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o ../dist
+```
+
+También hay workflow de GitHub Actions (`.github/workflows/build-windows.yml`) para generar el `.exe`.
