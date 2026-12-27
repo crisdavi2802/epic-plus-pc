@@ -8,7 +8,10 @@ Repositorio: <https://github.com/crisdavi2802/epic-plus-pc> (incluye también la
 
 ## Descargar e instalar en Windows
 
-1. Comprueba los [requisitos del equipo](GUIA.md#requisitos): Windows 11 x64, Microsoft Edge WebView2 Runtime y VLC de 64 bits para el reproductor integrado.
+1. Comprueba los [requisitos del equipo](GUIA.md#requisitos):
+   - Windows 11 x64.
+   - [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) — incluido en Windows 11; en Windows 10 se instala aparte ([instalador directo](https://go.microsoft.com/fwlink/p/?LinkId=2124703)).
+   - [VLC de 64 bits](https://www.videolan.org/vlc/download-windows.html) (opción **Windows 64-bit**) — necesario para el reproductor integrado; se busca en `Program Files\VideoLAN\VLC`.
 2. Descarga `EpicPlus-1.0-Windows-x64-Setup.exe` desde [Releases](https://github.com/crisdavi2802/epic-plus-pc/releases) y ábrelo.
 3. Pulsa **Instalar** y después **Finalizar**.
 4. Abre **EPIC+ TV Desktop** desde el menú Inicio o el escritorio.

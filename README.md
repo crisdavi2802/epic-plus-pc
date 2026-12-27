@@ -25,8 +25,8 @@ Lanzador de escritorio en C# (WinForms + WebView2) con reproductor libVLC integr
 ### Requisitos
 
 - Windows 11 x64.
-- Microsoft Edge WebView2 Runtime (viene con Windows 11; en Windows 10 se instala aparte).
-- VLC de 64 bits para el reproductor integrado (se busca en `Program Files\VideoLAN\VLC`).
+- [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) — incluido en Windows 11; en Windows 10 se instala aparte ([instalador directo](https://go.microsoft.com/fwlink/p/?LinkId=2124703)).
+- [VLC de 64 bits](https://www.videolan.org/vlc/download-windows.html) (opción **Windows 64-bit**) para el reproductor integrado; se busca en `Program Files\VideoLAN\VLC`.
 - Para **compilar**: .NET Framework 4.8 (`csc.exe` x64), PowerShell, `tar.exe` y las bibliotecas WebView2 x64 (el flujo de GitHub Actions las descarga del paquete NuGet oficial).
 
 Las bibliotecas WebView2 (`Microsoft.Web.WebView2.Core.dll`, `Microsoft.Web.WebView2.WinForms.dll` y `WebView2Loader.dll`) ya van incluidas en el instalador y en el ZIP portable.

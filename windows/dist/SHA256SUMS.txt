@@ -1,0 +1,2 @@
+64bf22b15777ff80fb47ea87e634807b9430d57d2dccd89cb149540b98cbf6b1  EpicPlus-1.0-Windows-x64-Setup.exe
+c4777b7adf6511d5f743fce7ea48589d7e4a6eca2f13bb5cfdeea4cbfea58642  EpicPlus-1.0-Windows-x64-Portable.zip

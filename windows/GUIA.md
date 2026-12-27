@@ -8,9 +8,9 @@ Esta carpeta contiene la versión para Windows del repositorio [epic-plus-pc](ht
 |---|---|
 | Windows 11 x64 | Sistema operativo objetivo. |
 | .NET Framework 4.8 | WinForms y compilador de C# de 64 bits. Solo se necesita para compilar. |
-| Microsoft Edge WebView2 Runtime | Motor de navegación de Windows. |
+| [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) | Motor de navegación de Windows. Incluido en Windows 11; en Windows 10 se instala aparte con el [instalador directo](https://go.microsoft.com/fwlink/p/?LinkId=2124703). |
 | Bibliotecas WebView2 x64 | Integración de WebView2 con .NET Framework. Se incluyen en `dist/portable` y en el instalador; solo hay que aportarlas al compilar. |
-| VLC de 64 bits | Video integrado mediante libVLC y sus complementos. Se busca bajo Program Files, en VideoLAN/VLC. |
+| [VLC de 64 bits](https://www.videolan.org/vlc/download-windows.html) | Video integrado mediante libVLC y sus complementos (opción **Windows 64-bit** en la descarga). Se busca bajo Program Files, en VideoLAN/VLC. |
 | PowerShell y tar.exe | Pruebas, generación de recursos y empaquetado. |
 | Node.js | Opcional para probar la lógica de preferencias. |
 
