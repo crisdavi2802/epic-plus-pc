@@ -1,0 +1,8 @@
+tests/Epic-Verificar-*/
+**/EpicWebPerfil*/
+**/PruebaCompleta/
+**/estado.log
+**/epic-test.txt
+*.har
+*.dmp
+dependencias/

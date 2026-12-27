@@ -1,0 +1,11 @@
+# Carpetas temporales de pruebas y perfiles web
+**/Epic-Verificar-*/
+**/EpicWebPerfil*/
+**/PruebaCompleta/
+**/dependencias/
+
+# Registros y volcados
+**/estado.log
+**/epic-test.txt
+*.har
+*.dmp

@@ -1,0 +1,35 @@
+﻿EPIC+ TV 1.0 | 2026-12-27 16:24
+OK EpicPlus-1.0-Windows-x64-Setup.exe --test
+OK EpicPlus-1.0-Windows-x64-Setup.exe --test
+OK archivos instalados iguales a Portable
+OK acceso e icono en Inicio de prueba
+OK acceso e icono en Escritorio de prueba
+OK EpicPlus.exe --test
+OK EpicPlus.exe --cine
+Unknown
+Pelis visible y pulsable: true
+Esc 2"pelis""buscar""inicio"
+[1350,true,true,true,"rgb(1, 2, 3)"]
+["",false,true]
+Unknown
+Inicio 1150
+Derecha 11150
+Izquierda 1402
+Barra 75% 29984
+Botón atrás 19984
+Botón adelante 29984
+F11 ida y regreso True
+Esc cine
+Misma ventana y WebView restaurada True
+Inicio 1139
+Derecha 11685
+Izquierda 0
+Barra 75% 30135
+Botón atrás 18122
+Botón adelante 30468
+F11 ida y regreso True
+Esc cine
+Misma ventana y WebView restaurada True
+OK ahorro de datos=false solicitudes=1
+OK ahorro de datos=true solicitudes=0
+Fin de pruebas locales. No se evaluaron los servidores remotos.

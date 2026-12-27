@@ -1,0 +1,21 @@
+# Scripts de Windows: siempre CRLF al hacer checkout
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Scripts de Linux: siempre LF
+*.sh text eol=lf
+*.py text eol=lf
+
+# Binarios
+*.exe binary
+*.dll binary
+*.ico binary
+*.png binary
+*.zip binary
+*.mp4 binary
+*.ts binary
+*.zst binary
+*.deb binary
+*.rpm binary
+*.gz binary
