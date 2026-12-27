@@ -6,7 +6,7 @@
 
 | Plataforma | Motor | Código y documentación | Paquetes |
 |---|---|---|---|
-| **Windows 10/11 x64** | WebView2 + libVLC (reproductor integrado) | [`windows/`](windows/) · [README](windows/README.md) · [Guía técnica](windows/GUIA.md) | `EpicPlus-1.0-Windows-x64-Setup.exe` · `EpicPlus-1.0-Windows-x64-Portable.zip` |
+| **Windows 11 x64** | WebView2 + libVLC (reproductor integrado) | [`windows/`](windows/) · [README](windows/README.md) · [Guía técnica](windows/GUIA.md) | `EpicPlus-1.0-Windows-x64-Setup.exe` · `EpicPlus-1.0-Windows-x64-Portable.zip` |
 | **Linux** (Ubuntu/Debian, Fedora, Arch, Flatpak) | WebKitGTK | raíz del repositorio (`src/`, `deb/`, `rpm/`, `arch/`, `flatpak/`, `dist/`) | `.deb` · `.rpm` · `.pkg.tar.zst` · `.tar.gz` |
 
 ## Descargas
@@ -18,13 +18,13 @@ Todos los paquetes están en **[Releases](https://github.com/crisdavi2802/epic-p
 
 ---
 
-## Windows 10/11 x64
+## Windows 11 x64
 
 Lanzador de escritorio en C# (WinForms + WebView2) con reproductor libVLC integrado para videos directos compatibles. No requiere emulador de Android.
 
 ### Requisitos
 
-- Windows 10/11 x64.
+- Windows 11 x64.
 - Microsoft Edge WebView2 Runtime (viene con Windows 11; en Windows 10 se instala aparte).
 - VLC de 64 bits para el reproductor integrado (se busca en `Program Files\VideoLAN\VLC`).
 - Para **compilar**: .NET Framework 4.8 (`csc.exe` x64), PowerShell, `tar.exe` y las bibliotecas WebView2 x64 (el flujo de GitHub Actions las descarga del paquete NuGet oficial).

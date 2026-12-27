@@ -6,7 +6,7 @@ Esta carpeta contiene la versión para Windows del repositorio [epic-plus-pc](ht
 
 | Componente | Uso |
 |---|---|
-| Windows 10/11 x64 | Sistema operativo objetivo. |
+| Windows 11 x64 | Sistema operativo objetivo. |
 | .NET Framework 4.8 | WinForms y compilador de C# de 64 bits. Solo se necesita para compilar. |
 | Microsoft Edge WebView2 Runtime | Motor de navegación de Windows. |
 | Bibliotecas WebView2 x64 | Integración de WebView2 con .NET Framework. Se incluyen en `dist/portable` y en el instalador; solo hay que aportarlas al compilar. |

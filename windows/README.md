@@ -1,6 +1,6 @@
 # EPIC+ TV para Windows 1.0
 
-Lanzador de escritorio para **Windows 10/11 x64**. Abre [PlayLatam](https://playlatam.site/iphone/) en una ventana de WebView2 con perfil móvil y modo de aplicación instalada. Para videos directos compatibles incorpora libVLC en la misma ventana. No requiere emulador de Android.
+Lanzador de escritorio para **Windows 11 x64**. Abre [PlayLatam](https://playlatam.site/iphone/) en una ventana de WebView2 con perfil móvil y modo de aplicación instalada. Para videos directos compatibles incorpora libVLC en la misma ventana. No requiere emulador de Android.
 
 Proyecto independiente, sin afiliación oficial con EPIC+ TV o PlayLatam. El catálogo y la disponibilidad de cada título dependen del servicio. Usa contenido al que tengas acceso autorizado.
 
@@ -8,7 +8,7 @@ Repositorio: <https://github.com/crisdavi2802/epic-plus-pc> (incluye también la
 
 ## Descargar e instalar en Windows
 
-1. Comprueba los [requisitos del equipo](GUIA.md#requisitos): Windows 10/11 x64, Microsoft Edge WebView2 Runtime y VLC de 64 bits para el reproductor integrado.
+1. Comprueba los [requisitos del equipo](GUIA.md#requisitos): Windows 11 x64, Microsoft Edge WebView2 Runtime y VLC de 64 bits para el reproductor integrado.
 2. Descarga `EpicPlus-1.0-Windows-x64-Setup.exe` desde [Releases](https://github.com/crisdavi2802/epic-plus-pc/releases) y ábrelo.
 3. Pulsa **Instalar** y después **Finalizar**.
 4. Abre **EPIC+ TV Desktop** desde el menú Inicio o el escritorio.
